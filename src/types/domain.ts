@@ -22,3 +22,25 @@ export const REGION_OPTIONS: RegionOption[] = [
   { code: "GANGNAM", label: "강남" },
   { code: "SEONGSU", label: "성수" },
 ];
+
+export type BookStatus = "available" | "reserved" | "exchanged" | "archived";
+
+export type BookCondition = "new" | "good" | "fair";
+
+export type Book = {
+  id: string;
+  owner_id: string;
+  title: string;
+  author: string;
+  publisher: string | null;
+  cover_image_url: string | null;
+  description: string | null;
+  exchange_reason: string | null;
+  book_condition: BookCondition;
+  annotation_allowed: boolean;
+  region_code: string;
+  region_label: string;
+  status: BookStatus;
+  created_at: string;
+  updated_at: string;
+};

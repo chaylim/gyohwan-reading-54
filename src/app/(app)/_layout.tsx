@@ -1,6 +1,15 @@
 import { Stack } from "expo-router";
 import React from "react";
 
-export default function RootLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+export default function AppLayout() {
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+      }}
+    >
+      <Stack.Screen name="index" />
+      <Stack.Screen name="create-book" />
+    </Stack>
+  );
 }
